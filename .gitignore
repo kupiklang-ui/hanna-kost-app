@@ -1,0 +1,7 @@
+# Jangan upload file build APK/AAB besar ke GitHub
+*.apk
+*.aab
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
